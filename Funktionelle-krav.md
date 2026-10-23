@@ -1,5 +1,5 @@
 
-Spilfirmaet Drechsler skal have bygget en online version af det klassiske brætspil Matador. Drechler ønsker kun den logiske spil-mekanisme, et andet firma skal bygge det grafiske lag på senere. 
+Spilfirmaet Alga (tidligere Drechler) skal have bygget en online version af det klassiske brætspil Matador. Drechler ønsker kun den logiske spil-mekanisme, et andet firma skal bygge det grafiske lag på senere. 
 
 Spillet skal have de elementer som kan ses i det fysiske spil, men de skal kun eksistere som tekst i løsningen. 
 
